@@ -86,14 +86,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "cxx-playground"
-version = "0.1.0"
-dependencies = [
- "cxx",
- "cxx-build",
-]
-
-[[package]]
 name = "cxxbridge-cmd"
 version = "1.0.190"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -184,6 +176,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a338cc41d27e6cc6dce6cefc13a0729dfbb81c262b1f519331575dd80ef3067f"
 dependencies = [
  "proc-macro2",
+]
+
+[[package]]
+name = "rust-cxx-playground"
+version = "0.1.0"
+dependencies = [
+ "cxx",
+ "cxx-build",
 ]
 
 [[package]]
