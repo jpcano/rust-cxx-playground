@@ -1,4 +1,4 @@
-#include "cxx-playground/include/blobstore.h"
+#include "rust-cxx-playground/include/blobstore.h"
 
 #include <algorithm>
 #include <functional>
@@ -6,7 +6,7 @@
 #include <string>
 #include <unordered_map>
 
-#include "cxx-playground/src/main.rs.h"
+#include "rust-cxx-playground/src/main.rs.h"
 
 // Toy implementation of an in-memory blobstore.
 //

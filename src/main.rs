@@ -11,7 +11,7 @@ mod ffi {
     }
 
     unsafe extern "C++" {
-        include!("cxx-playground/include/blobstore.h");
+        include!("rust-cxx-playground/include/blobstore.h");
 
         type BlobstoreClient;
 
