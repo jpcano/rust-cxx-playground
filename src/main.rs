@@ -48,6 +48,7 @@ fn main() {
 
     // Add a tag.
     client.tag(blobid, "rust");
+    client.tag(blobid, "cpp");
 
     // Read back the tags.
     let metadata = client.metadata(blobid);
