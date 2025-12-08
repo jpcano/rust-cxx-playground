@@ -24,7 +24,7 @@ mod ffi {
 }
 
 unsafe extern "C" {
-    static mynumber: libc::c_int;
+    static mut mynumber: libc::c_int;
 }
 
 // An iterator over contiguous chunks of a discontiguous file object. Toy
@@ -58,5 +58,8 @@ fn main() {
     // Read back the tags.
     let metadata = client.metadata(blobid);
     println!("tags = {:?}", metadata.tags);
+    unsafe {
+        mynumber += 1;
+    }
     println!("mynumber = {}", unsafe { mynumber });
 }
