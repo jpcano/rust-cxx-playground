@@ -8,7 +8,7 @@
 
 #include "rust-cxx-playground/src/main.rs.h"
 
-uint64_t mynumber;
+int mynumber = 42;
 
 // Toy implementation of an in-memory blobstore.
 //

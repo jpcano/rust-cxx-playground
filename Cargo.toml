@@ -5,6 +5,7 @@ edition = "2024"
 
 [dependencies]
 cxx = "1.0"
+libc = "0.2.0"
 
 [build-dependencies]
 cxx-build = "1.0"

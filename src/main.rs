@@ -23,6 +23,10 @@ mod ffi {
     }
 }
 
+unsafe extern "C" {
+    static mynumber: libc::c_int;
+}
+
 // An iterator over contiguous chunks of a discontiguous file object. Toy
 // implementation uses a Vec<Vec<u8>> but in reality this might be iterating
 // over some more complex Rust data structure like a rope, or maybe loading
@@ -54,4 +58,5 @@ fn main() {
     // Read back the tags.
     let metadata = client.metadata(blobid);
     println!("tags = {:?}", metadata.tags);
+    println!("mynumber = {}", unsafe { mynumber });
 }

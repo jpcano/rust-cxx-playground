@@ -3,9 +3,10 @@
 
 #include "rust/cxx.h"
 
+extern int mynumber;
+
 struct MultiBuf;
 struct BlobMetadata;
-extern uint64_t mynumber;
 
 class BlobstoreClient {
  public:
