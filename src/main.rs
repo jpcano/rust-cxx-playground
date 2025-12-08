@@ -4,6 +4,7 @@ mod ffi {
         size: usize,
         tags: Vec<String>,
     }
+
     extern "Rust" {
         type MultiBuf;
 
@@ -16,9 +17,9 @@ mod ffi {
         type BlobstoreClient;
 
         fn new_blobstore_client() -> UniquePtr<BlobstoreClient>;
-        fn put(&self, parts: &mut MultiBuf) -> u64;
-        fn tag(&self, blobid: u64, tag: &str);
-        fn metadata(&self, blobid: u64) -> BlobMetadata;
+        fn put(self: &BlobstoreClient, parts: &mut MultiBuf) -> u64;
+        fn tag(self: &BlobstoreClient, blobid: u64, tag: &str);
+        fn metadata(self: &BlobstoreClient, blobid: u64) -> BlobMetadata;
     }
 }
 

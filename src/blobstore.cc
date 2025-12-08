@@ -8,6 +8,8 @@
 
 #include "rust-cxx-playground/src/main.rs.h"
 
+uint64_t mynumber;
+
 // Toy implementation of an in-memory blobstore.
 //
 // In reality the implementation of BlobstoreClient could be a large
