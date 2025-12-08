@@ -3,7 +3,9 @@
 
 #include "rust/cxx.h"
 
+extern "C" {
 extern int mynumber;
+}
 
 struct MultiBuf;
 struct BlobMetadata;
